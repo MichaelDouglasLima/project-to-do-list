@@ -15,7 +15,6 @@ body {
   background-color: #EFEFEF;
   padding: 20px 30px;
   border-radius: 10px;
-  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
 }
 
 h1 {
@@ -32,4 +31,59 @@ p {
 
 input {
   box-sizing: border-box;
+}
+
+button {
+  background-color: #333974;
+  color: #FFF;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.3s;
+  margin-right: 10px;
+}
+
+button:hover {
+  opacity: 1;
+}
+
+.todo_list {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #555;
+}
+
+.todo {
+  background-color: #FFF;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.complete {
+  background-color: #5CB85C;
+  /* margin-right: 5px; */
+}
+
+.remove {
+  background-color: #B9534F;
+}
+
+
+.todo_form {
+  padding-bottom: 1.5rem;
+}
+
+input, select {
+  padding: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #DDD;
+  border-radius: 3px;
+  width: 100%;
 }

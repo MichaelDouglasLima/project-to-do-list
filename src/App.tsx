@@ -32,6 +32,20 @@ function App() {
     }
   ])
 
+  const addTodo = (text: string, category: string) => {
+    const newTodos = [ 
+      ...todos,
+      {
+        id: Math.random() * 10000,
+        text,
+        category,
+        isCompleted: false
+      }
+    ]
+
+    setTodos(newTodos)
+  }
+
   return (
     <div className="app">
       <h1>Lista de Tarefas</h1>
@@ -45,7 +59,7 @@ function App() {
         />
       ))}
 
-      <TodoForm />
+      <TodoForm addTodo={addTodo} />
     </div>
   )
 }
